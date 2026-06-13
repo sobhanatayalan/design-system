@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The AI-Native UX Loop</title>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: #ECEFF8; }
+svg { display: block; width: 100%; height: auto; }
+text { font-family: 'Inter', sans-serif; }
+.serif { font-family: 'EB Garamond', Georgia, serif; }
+</style>
+</head>
+<body>
+<svg viewBox="0 0 900 860" xmlns="http://www.w3.org/2000/svg">
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 Z" fill="#B0BADF"/>
+    </marker>
+    <marker id="arr-dk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 Z" fill="#3A4880"/>
+    </marker>
+    <filter id="card-shadow" x="-4%" y="-4%" width="108%" height="118%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#8090C0" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+
+  <!-- ── BACKGROUND ── -->
+  <rect width="900" height="860" fill="#ECEFF8" rx="16"/>
+
+  <!-- ── HEADER ── -->
+  <text x="50" y="58" class="serif" font-size="26" fill="#1A1D3A" font-weight="400" letter-spacing="-0.01em">The AI-Native UX Loop</text>
+  <text x="50" y="80" font-size="10" fill="#9098C0" letter-spacing="0.1em">A SINGLE CONTINUOUS DISCIPLINE · NO HANDOFF BOUNDARIES</text>
+  <line x1="50" y1="96" x2="850" y2="96" stroke="#D4D8EF" stroke-width="0.75"/>
+
+  <!-- ═══ ARROWS ═══ -->
+
+  <!-- N1 → N2: UX STRATEGY → FIGMA DESIGN -->
+  <path d="M 554,308 C 572,336 566,356 556,367" fill="none" stroke="#C0C8E4" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- N2 → N3: FIGMA DESIGN → CODE OUTPUT -->
+  <path d="M 662,437 C 664,520 640,568 622,617" fill="none" stroke="#C0C8E4" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- N3 → N4: CODE OUTPUT → TEST & LEARN -->
+  <path d="M 468,652 C 456,672 440,672 430,652" fill="none" stroke="#C0C8E4" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- N4 → N5: TEST & LEARN → DESIGN SYSTEM -->
+  <path d="M 262,617 C 240,572 226,494 236,439" fill="none" stroke="#C0C8E4" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- N5 → N1: DESIGN SYSTEM → UX STRATEGY (feedback loop, dashed dark) -->
+  <path d="M 324,367 C 308,326 328,286 342,270" fill="none" stroke="#3A4880" stroke-width="1.5" stroke-dasharray="6,4" marker-end="url(#arr-dk)"/>
+
+  <!-- ═══ CENTER CIRCLE ═══ -->
+  <circle cx="450" cy="488" r="84" fill="none" stroke="#C8CCEC" stroke-width="1" stroke-dasharray="4,5"/>
+  <circle cx="450" cy="488" r="67" fill="#F0F2FA" filter="url(#card-shadow)"/>
+  <circle cx="450" cy="488" r="67" fill="none" stroke="#D4D8EE" stroke-width="1"/>
+  <circle cx="450" cy="470" r="10" fill="#7878C8" fill-opacity="0.14"/>
+  <circle cx="450" cy="470" r="5" fill="#5858A8" fill-opacity="0.6"/>
+  <text x="450" y="492" text-anchor="middle" font-size="12" fill="#4A5898" font-weight="600">AI at every</text>
+  <text x="450" y="510" text-anchor="middle" font-size="12" fill="#4A5898" font-weight="600">stage</text>
+
+  <!-- ═══ NODE 1: UX STRATEGY ═══ -->
+  <rect x="330" y="245" width="230" height="73" rx="10" fill="#FFFFFF" stroke="#D4D8EF" stroke-width="1" filter="url(#card-shadow)"/>
+  <rect x="330" y="245" width="4" height="73" fill="#01BCF3" rx="2"/>
+  <text x="344" y="268" font-size="10.5" fill="#1A1D3A" font-weight="700" letter-spacing="0.08em">UX STRATEGY</text>
+  <text x="344" y="286" font-size="10.5" fill="#7880A0">Claude · Research synthesis</text>
+  <text x="344" y="304" font-size="9.5" fill="#A8B2C8">Insights → direction, same session</text>
+  <text x="554" y="260" text-anchor="end" font-size="9" fill="#C8D0E4">01</text>
+
+  <!-- ═══ NODE 2: FIGMA DESIGN ═══ -->
+  <rect x="548" y="368" width="230" height="73" rx="10" fill="#FFFFFF" stroke="#D4D8EF" stroke-width="1" filter="url(#card-shadow)"/>
+  <rect x="548" y="368" width="4" height="73" fill="#8878E8" rx="2"/>
+  <text x="562" y="391" font-size="10.5" fill="#1A1D3A" font-weight="700" letter-spacing="0.08em">FIGMA DESIGN</text>
+  <text x="562" y="409" font-size="10.5" fill="#7880A0">Figma AI · Design tokens</text>
+  <text x="562" y="427" font-size="9.5" fill="#A8B2C8">Exploration at the speed of thought</text>
+  <text x="772" y="383" text-anchor="end" font-size="9" fill="#C8D0E4">02</text>
+
+  <!-- ═══ NODE 3: CODE OUTPUT (highlighted) ═══ -->
+  <rect x="468" y="618" width="230" height="73" rx="10" fill="#FFFFFF" stroke="#3A4880" stroke-width="1.5" filter="url(#card-shadow)"/>
+  <rect x="468" y="618" width="4" height="73" fill="#3A4880" rx="2"/>
+  <text x="482" y="641" font-size="10.5" fill="#1A1D3A" font-weight="700" letter-spacing="0.08em">CODE OUTPUT</text>
+  <text x="482" y="659" font-size="10.5" fill="#7880A0">Claude Code · Cursor</text>
+  <text x="482" y="677" font-size="9.5" fill="#A8B2C8">Production components, no handoff</text>
+  <text x="692" y="633" text-anchor="end" font-size="9" fill="#C8D0E4">03</text>
+
+  <!-- ═══ NODE 4: TEST & LEARN ═══ -->
+  <rect x="202" y="618" width="230" height="73" rx="10" fill="#FFFFFF" stroke="#D4D8EF" stroke-width="1" filter="url(#card-shadow)"/>
+  <rect x="202" y="618" width="4" height="73" fill="#46D5B3" rx="2"/>
+  <text x="216" y="641" font-size="10.5" fill="#1A1D3A" font-weight="700" letter-spacing="0.08em">TEST &amp; LEARN</text>
+  <text x="216" y="659" font-size="10.5" fill="#7880A0">Real users · Real feedback</text>
+  <text x="216" y="677" font-size="9.5" fill="#A8B2C8">Learning that feeds back same day</text>
+  <text x="426" y="633" text-anchor="end" font-size="9" fill="#C8D0E4">04</text>
+
+  <!-- ═══ NODE 5: DESIGN SYSTEM ═══ -->
+  <rect x="122" y="368" width="230" height="73" rx="10" fill="#FFFFFF" stroke="#D4D8EF" stroke-width="1" filter="url(#card-shadow)"/>
+  <rect x="122" y="368" width="4" height="73" fill="#9988E0" rx="2"/>
+  <text x="136" y="391" font-size="10.5" fill="#1A1D3A" font-weight="700" letter-spacing="0.08em">DESIGN SYSTEM</text>
+  <text x="136" y="409" font-size="10.5" fill="#7880A0">Tokens · Components</text>
+  <text x="136" y="427" font-size="9.5" fill="#A8B2C8">Consistent, living, code-connected</text>
+  <text x="346" y="383" text-anchor="end" font-size="9" fill="#C8D0E4">05</text>
+
+  <!-- ── DASHED ARROW LABEL ── -->
+  <text x="256" y="302" text-anchor="middle" font-size="9" fill="#6870A8" font-style="italic">AI accelerates</text>
+  <text x="256" y="316" text-anchor="middle" font-size="9" fill="#6870A8" font-style="italic">the feedback loop</text>
+
+  <!-- ── FOOTER ── -->
+  <line x1="50" y1="770" x2="850" y2="770" stroke="#D4D8EF" stroke-width="0.75"/>
+  <text x="450" y="794" text-anchor="middle" font-size="10.5" fill="#A0A8C0">A UX leader who thinks in systems and understands code is now dramatically more powerful than one who operates in one domain.</text>
+  <text x="450" y="813" text-anchor="middle" font-size="10" fill="#B8C0D4">The traditional handoff model loses fidelity at every boundary. The AI-native loop preserves intent from research to production.</text>
+
+</svg>
+</body>
+</html>
